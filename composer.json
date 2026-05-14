@@ -1,0 +1,6 @@
+{
+    "name": "simhadri/mongo-db",
+    "require": {
+        "mongodb/mongodb": "^2.3"
+    }
+}
